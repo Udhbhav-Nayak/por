@@ -1,0 +1,46 @@
+body,h1,h2,p{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+header{
+    background-color: rgb(175, 100, 100);
+    color: azure;
+    padding: 2rem;
+    text-align: center;
+    align-items: center;
+    
+}
+main{
+    padding: 2rem;
+}
+.profile{
+    display:flex;
+    align-items: center;
+}
+.photo{
+    flex: 1;
+    padding: 2rem;
+}
+.photo img{
+    max-width: 100%;
+    height: auto;
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+.bio {
+flex:4;
+}
+footer {
+text-align: center;
+padding: 1rem 0;
+background-color: #333;
+color: #fff;
+}
+@media screen and (max-width: 768px) {
+.profile {
+flex-direction: row;
+}}
